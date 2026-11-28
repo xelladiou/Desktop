@@ -1,6 +1,6 @@
 #study planner
 #I'm new to python,ai and internet research help me to make this project
-#nothing is copy pasted or stolen from others or ai but some lines are inspired by it
+#nothing is copy pasted from the internet or ai,but it helped me understand concepts used for this code(mostly json and the dates)
 #version 1.0
 
 from dataclasses import dataclass, asdict
