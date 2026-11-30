@@ -92,7 +92,7 @@ while task.lower() != "end":
             if i["subject"].lower() != de.lower()
         ]
         if len(data["tasks"]) < before:
-            with open('data.json','w') as file:
+            with open(filename,'w') as file:
                 json.dump(data,file,indent=4)
             print(f"Deleted {de}.")
         else:
