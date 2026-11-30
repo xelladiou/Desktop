@@ -99,7 +99,7 @@ while task.lower() != "end":
             print("Exam not found.")
                 
 
-    elif task.lower()=="edit" or "change":
+    elif task.lower()==["edit","change"]:
         ee=input("What exam you want to edit?:").strip()#ee=edit exam
         found=None
         for i in data ["tasks"]:
